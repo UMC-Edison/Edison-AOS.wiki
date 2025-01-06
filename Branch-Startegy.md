@@ -1,4 +1,4 @@
-### Git Flow
+# Git Flow
 ![image](https://github.com/user-attachments/assets/d6b3a61e-0c09-4035-ba1f-67d1a3216352)
 
 ## main branch
